@@ -1,0 +1,309 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\GestaoLoja.bundle.scp.css",
+      "PackagePath": "staticwebassets\\GestaoLoja.4qy0rrslbu.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\KiwiAmarelotransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\KiwiAmarelotransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\MelTransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\MelTransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\amendoastransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\amendoastransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\amendoinstransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\amendoinstransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\anonastranso220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\anonastranso220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\avelastransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\avelastransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\bananastransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\bananastransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\cajustransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\cajustransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\castanhastransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\castanhastransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\cerejatransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\cerejatransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\cestofrutas2.jpeg",
+      "PackagePath": "staticwebassets\\Produtos\\cestofrutas2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\cestofrutatransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\cestofrutatransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\compotastransp.png",
+      "PackagePath": "staticwebassets\\Produtos\\compotastransp.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\coracaomorangostrransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\coracaomorangostrransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\crepefrutatransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\crepefrutatransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\crepemorangoschocolatetransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\crepemorangoschocolatetransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\datasespeciais.jpg",
+      "PackagePath": "staticwebassets\\Produtos\\datasespeciais.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\frutastransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\frutastransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\frutossecostranso220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\frutossecostranso220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\ideiasfrutas220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\ideiasfrutas220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\kiwitransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\kiwitransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\laranjatransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\laranjatransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\limonadatransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\limonadatransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\macatransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\macatransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\maracujatransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\maracujatransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\melaotransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\melaotransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\morangotransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\morangotransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\noproducts.png",
+      "PackagePath": "staticwebassets\\Produtos\\noproducts.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\nozestransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\nozestransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\origemfrutastransp.png",
+      "PackagePath": "staticwebassets\\Produtos\\origemfrutastransp.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\passastransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\passastransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\peratransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\peratransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\pessego-paraguaio.jpg",
+      "PackagePath": "staticwebassets\\Produtos\\pessego-paraguaio.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\pessegomaratransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\pessegomaratransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\pesseparaguaiotransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\pesseparaguaiotransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\pinhoestransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\pinhoestransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\pistaciostransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\pistaciostransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\quicksilver.jpg",
+      "PackagePath": "staticwebassets\\Produtos\\quicksilver.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\receitasfrutas.png",
+      "PackagePath": "staticwebassets\\Produtos\\receitasfrutas.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\receitassobremesas.png",
+      "PackagePath": "staticwebassets\\Produtos\\receitassobremesas.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\rodafrutas.jpg",
+      "PackagePath": "staticwebassets\\Produtos\\rodafrutas.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\sacofrutas.jpg",
+      "PackagePath": "staticwebassets\\Produtos\\sacofrutas.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\sumamangatransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\sumamangatransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\sumoananastransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\sumoananastransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\sumolaranjatransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\sumolaranjatransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\sumosfrutas.png",
+      "PackagePath": "staticwebassets\\Produtos\\sumosfrutas.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\sumotropicaltransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\sumotropicaltransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\tacafrutatransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\tacafrutatransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\tangerinatransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\tangerinatransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\tortamorangotransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\tortamorangotransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\uvatransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\uvatransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\Produtos\\wafflestransp220x120.png",
+      "PackagePath": "staticwebassets\\Produtos\\wafflestransp220x120.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\about.png",
+      "PackagePath": "staticwebassets\\img\\about.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\backicon.png",
+      "PackagePath": "staticwebassets\\img\\backicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\deleteicon.png",
+      "PackagePath": "staticwebassets\\img\\deleteicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\detailsicon.png",
+      "PackagePath": "staticwebassets\\img\\detailsicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\editicon.png",
+      "PackagePath": "staticwebassets\\img\\editicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\frutaria.jpg",
+      "PackagePath": "staticwebassets\\img\\frutaria.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\headicon.png",
+      "PackagePath": "staticwebassets\\img\\headicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\icoperfil.png",
+      "PackagePath": "staticwebassets\\img\\icoperfil.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\login.png",
+      "PackagePath": "staticwebassets\\img\\login.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\noproductstrans.png",
+      "PackagePath": "staticwebassets\\img\\noproductstrans.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\novo.png",
+      "PackagePath": "staticwebassets\\img\\novo.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\regi.png",
+      "PackagePath": "staticwebassets\\img\\regi.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\register.png",
+      "PackagePath": "staticwebassets\\img\\register.png"
+    },
+    {
+      "Id": "C:\\Users\\Utilizador\\Desktop\\TrabalhoPratico\\GestaoLoja\\GestaoLoja\\wwwroot\\img\\saveicon.png",
+      "PackagePath": "staticwebassets\\img\\saveicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.GestaoLoja.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.GestaoLoja.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.GestaoLoja.props",
+      "PackagePath": "build\\GestaoLoja.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.GestaoLoja.props",
+      "PackagePath": "buildMultiTargeting\\GestaoLoja.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.GestaoLoja.props",
+      "PackagePath": "buildTransitive\\GestaoLoja.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,279 @@
+﻿@page "/checkout"
+@using Microsoft.AspNetCore.Components.Authorization
+@using RCLComum.Services.Carrinho
+@using RCLAPI.Services
+@inject ICarrinhoService CarrinhoService
+@inject NavigationManager NavigationManager
+@inject AuthenticationStateProvider AuthStateProvider
+@inject IApiServices ApiService
+@using RCLAPI.DTO
+
+<div class="container mt-4">
+    <h3>Checkout</h3>
+
+    <AuthorizeView>
+        <Authorized Context="authContext">
+            <div class="row">
+                <!-- Formulários à esquerda -->
+                <div class="col-md-8">
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title mb-4">Endereço de Entrega</h5>
+
+                            <EditForm Model="@enderecoModel" OnValidSubmit="ProcessarPedido">
+                                <DataAnnotationsValidator />
+
+                                <div class="row">
+                                    <!-- Nome -->
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Nome</label>
+                                        <InputText @bind-Value="enderecoModel.Nome" class="form-control" />
+                                        <ValidationMessage For="@(() => enderecoModel.Nome)" />
+                                    </div>
+
+                                    <!-- Apelido -->
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Apelido</label>
+                                        <InputText @bind-Value="enderecoModel.Apelido" class="form-control" />
+                                        <ValidationMessage For="@(() => enderecoModel.Apelido)" />
+                                    </div>
+                                </div>
+
+                                <!-- Rua -->
+                                <div class="mb-3">
+                                    <label class="form-label">Rua</label>
+                                    <InputText @bind-Value="enderecoModel.Rua" class="form-control" />
+                                    <ValidationMessage For="@(() => enderecoModel.Rua)" />
+                                </div>
+
+                                <div class="row">
+                                    <!-- Número -->
+                                    <div class="col-md-4 mb-3">
+                                        <label class="form-label">Número</label>
+                                        <InputText @bind-Value="enderecoModel.Numero" class="form-control" />
+                                        <ValidationMessage For="@(() => enderecoModel.Numero)" />
+                                    </div>
+
+                                    <!-- Complemento -->
+                                    <div class="col-md-8 mb-3">
+                                        <label class="form-label">Complemento</label>
+                                        <InputText @bind-Value="enderecoModel.Complemento" class="form-control" />
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <!-- Cidade -->
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Cidade</label>
+                                        <InputText @bind-Value="enderecoModel.Cidade" class="form-control" />
+                                        <ValidationMessage For="@(() => enderecoModel.Cidade)" />
+                                    </div>
+
+                                    <!-- Código Postal -->
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Código Postal</label>
+                                        <InputText @bind-Value="enderecoModel.CodigoPostal" class="form-control" />
+                                        <ValidationMessage For="@(() => enderecoModel.CodigoPostal)" />
+                                    </div>
+                                </div>
+
+                                <!-- Informações do Cartão -->
+                                <h5 class="mt-4 mb-3">Informações de Pagamento</h5>
+
+                                <!-- Número do Cartão -->
+                                <div class="mb-3">
+                                    <label class="form-label">Número do Cartão</label>
+                                    <InputText @bind-Value="pagamentoModel.NumeroCartao"
+                                               class="form-control"
+                                               placeholder="1234 5678 9012 3456" />
+                                    <ValidationMessage For="@(() => pagamentoModel.NumeroCartao)" />
+                                </div>
+
+                                <div class="row">
+                                    <!-- Data de Validade -->
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Data de Validade</label>
+                                        <div class="input-group">
+                                            <InputSelect @bind-Value="pagamentoModel.MesValidade" class="form-select">
+                                                @for (int i = 1; i <= 12; i++)
+                                                {
+                                                    <option value="@i.ToString("D2")">@i.ToString("D2")</option>
+                                                }
+                                            </InputSelect>
+                                            <InputSelect @bind-Value="pagamentoModel.AnoValidade" class="form-select">
+                                                @for (int i = DateTime.Now.Year; i <= DateTime.Now.Year + 10; i++)
+                                                {
+                                                    <option value="@i">@i</option>
+                                                }
+                                            </InputSelect>
+                                        </div>
+                                    </div>
+
+                                    <!-- CVV -->
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">CVV</label>
+                                        <InputText @bind-Value="pagamentoModel.Cvv"
+                                                   class="form-control"
+                                                   maxlength="4" />
+                                        <ValidationMessage For="@(() => pagamentoModel.Cvv)" />
+                                    </div>
+                                </div>
+
+                                <div class="d-grid gap-2">
+                                    <button type="submit" class="btn btn-primary" disabled="@processando">
+                                        @if (processando)
+                                        {
+                                            <span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>
+                                            <span>Processando...</span>
+                                        }
+                                        else
+                                        {
+                                            <span>Finalizar Compra</span>
+                                        }
+                                    </button>
+                                </div>
+                            </EditForm>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resumo do pedido à direita -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Resumo do Pedido</h5>
+
+                            @if (itensCarrinho != null)
+                            {
+                                @foreach (var item in itensCarrinho)
+                                {
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <small>@item.NomeProduto x @item.Quantidade</small>
+                                        <small>€@(item.PrecoUnitario * item.Quantidade)</small>
+                                    </div>
+                                }
+
+                                <hr>
+
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span>Subtotal</span>
+                                    <span>€@subtotal.ToString("F2")</span>
+                                </div>
+
+                                @if (taxaEntrega > 0)
+                                {
+                                    <div class="d-flex justify-content-between mb-2">
+                                        <span>Taxa de Entrega</span>
+                                        <span>€@taxaEntrega.ToString("F2")</span>
+                                    </div>
+                                }
+
+                                <hr>
+
+                                <div class="d-flex justify-content-between">
+                                    <strong>Total</strong>
+                                    <strong>€@total.ToString("F2")</strong>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </Authorized>
+        <NotAuthorized>
+            <div class="alert alert-warning">
+                Por favor, faça login para continuar com a compra.
+                <button class="btn btn-primary" @onclick="RedirecionarParaLogin">
+                    Fazer Login
+                </button>
+            </div>
+        </NotAuthorized>
+    </AuthorizeView>
+</div>
+
+@code {
+    private EnderecoModel enderecoModel = new();
+    private PagamentoModel pagamentoModel = new();
+    private List<ItemCarrinhoCompra> itensCarrinho;
+    private decimal subtotal = 0;
+    private decimal taxaEntrega = 5.00M;
+    private decimal total = 0;
+    private bool processando = false;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await CarregarCarrinho();
+    }
+
+    private async Task CarregarCarrinho()
+    {
+        var response = await CarrinhoService.ObterCarrinho();
+        if (response.Data != null)
+        {
+            itensCarrinho = response.Data;
+            CalcularTotais();
+        }
+    }
+
+    private void CalcularTotais()
+    {
+        subtotal = itensCarrinho.Sum(item => item.Quantidade * item.PrecoUnitario);
+        taxaEntrega = subtotal > 10 ? 0 : 5.00M;
+        total = subtotal + taxaEntrega;
+     
+    }
+
+    private async Task ProcessarPedido()
+    {
+        processando = true;
+        try
+        {
+            // Mapear o enderecoModel para EnderecoDTO
+            var enderecoDto = new EnderecoDTO
+                {
+                    Nome = enderecoModel.Nome,
+                    Apelido = enderecoModel.Apelido,
+                    Rua = enderecoModel.Rua,
+                    Numero = enderecoModel.Numero,
+                    Complemento = enderecoModel.Complemento,
+                    Cidade = enderecoModel.Cidade,
+                    CodigoPostal = enderecoModel.CodigoPostal
+                };
+
+            var checkoutDto = new CheckoutDTO
+                {
+                    Endereco = enderecoDto,
+                    ValorTotal = total,
+                    Itens = itensCarrinho
+                };
+
+            var response = await ApiService.CriarPedido(checkoutDto);
+
+            if (response.Data > 0) // Pedido criado com sucesso
+            {
+                // Limpar o carrinho
+                await CarrinhoService.LimparCarrinho();
+
+                // Redirecionar para página de sucesso
+                NavigationManager.NavigateTo($"/pedido-sucesso/{response.Data}");
+            }
+            else
+            {
+                // TODO: Mostrar mensagem de erro
+            }
+        }
+        catch (Exception ex)
+        {
+            // TODO: Tratar erro
+        }
+        finally
+        {
+            processando = false;
+        }
+    }
+
+    private void RedirecionarParaLogin()
+    {
+        NavigationManager.NavigateTo("/modalogin");
+    }
+}

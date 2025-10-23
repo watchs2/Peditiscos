@@ -1,0 +1,111 @@
+﻿@page "/modalogin"
+@using Microsoft.AspNetCore.Authorization
+@using Microsoft.EntityFrameworkCore
+@using RCLAPI.DTO
+@using RCLAPI.Services
+@using RCLComum.Services
+@rendermode InteractiveServer
+@inject IAuthService AuthService
+@inject NavigationManager NavigationManager
+
+<div id="myModal" class="modal" style="display:@estado">
+    <div class="modal-content">
+        <h1>Login de Utilizador</h1>
+        <span class="close" @onclick="Modal">&times;</span>
+
+        @if (!string.IsNullOrEmpty(errorMessage))
+        {
+            <div class="alert alert-danger">
+                @errorMessage
+            </div>
+        }
+
+        <EditForm method="post" Model="Utilizador" OnValidSubmit="LoginUser" FormName="create" Enhance>
+            <DataAnnotationsValidator />
+            <ValidationSummary class="text-danger" />
+
+            <label for="mail" class="form-label">EMail:</label>
+            <InputText id="mail" @bind-Value="Utilizador.EMail" class="form-control" />
+            <ValidationMessage For="() => Utilizador.EMail" class="text-danger" />
+
+            <label for="password" class="form-label">Password:</label>
+            <InputText id="password" type=password @bind-Value="Utilizador.Password" class="form-control" />
+            <ValidationMessage For="() => Utilizador.Password" class="text-danger" />
+
+            <button type="submit" class="btn btn-primary" disabled="@isLoading">
+                @if (isLoading)
+                {
+                    <span>Aguarde...</span>
+                }
+                else
+                {
+                    <img title="Login" src="/images/login.png" style="height:30px" />
+                }
+            </button>
+
+            <a href="/" type="button" class="btn btn-outline-secondary">
+                <img title="Recuar" src="/images/backicon.png" style="height:30px" />
+            </a>
+        </EditForm>
+    </div>
+</div>
+
+@code {
+    [SupplyParameterFromForm]
+    public Utilizador Utilizador { get; set; } = new();
+
+    private string estado = "block";
+    private string errorMessage = string.Empty;
+    private bool isLoading = false;
+
+    private void Modal()
+    {
+        if (estado == "block")
+            estado = "none";
+        else
+            estado = "block";
+        NavigationManager.NavigateTo("/");
+    }
+
+    private async Task LoginUser()
+    {
+        try
+        {
+            isLoading = true;
+            errorMessage = string.Empty;
+
+            var success = await AuthService.Login(Utilizador.EMail, Utilizador.Password);
+            if (success)
+            {
+                NavigationManager.NavigateTo("/", true);
+            }
+            else
+            {
+                errorMessage = "Login falhou. Verifique suas credenciais.";
+            }
+        }
+        catch (Exception ex)
+        {
+            errorMessage = "Ocorreu um erro ao tentar fazer login.";
+            Console.WriteLine($"Erro no login: {ex.Message}");
+        }
+        finally
+        {
+            isLoading = false;
+        }
+    }
+}
+
+<style>
+    .alert {
+        padding: 1rem;
+        margin-bottom: 1rem;
+        border-radius: 4px;
+    }
+
+    .alert-danger {
+        background-color: #f8d7da;
+        border-color: #f5c6cb;
+        color: #721c24;
+    }
+</style>

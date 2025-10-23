@@ -1,0 +1,179 @@
+﻿@page "/gereencomenda"
+@attribute [Authorize(Roles = "Admin, Funcionario")]
+@using Microsoft.AspNetCore.Authorization
+@using Microsoft.EntityFrameworkCore
+@using Microsoft.AspNetCore.Components.QuickGrid
+@using GestaoLoja.Entities
+@using GestaoLoja.Data
+@inject ApplicationDbContext DbContext
+@rendermode InteractiveServer
+
+<h3>Gestão de Pedidos</h3>
+
+@if (isLoading)
+{
+    <p>A carregar pedidos...</p>
+}
+else if (Pedidos == null || !Pedidos.Any())
+{
+    <p>Não existem pedidos.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Data</th>
+                <th>Cliente</th>
+                <th>Total</th>
+                <th>Status</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var pedido in Pedidos)
+            {
+                <tr>
+                    <td>@pedido.DataPedido.ToString("dd/MM/yyyy")</td>
+                    <td>@pedido.Nome</td>
+                    <td>@pedido.ValorTotal.ToString("C")</td>
+                    <td>@pedido.Status</td>
+                    <td>
+                        <button class="btn btn-info" @onclick="() => MostrarDetalhes(pedido.Id)">Detalhes</button>
+                        @if (pedido.Status != "Aceito")
+                        {
+                            <button class="btn btn-success" @onclick="() => AceitarPedido(pedido.Id)">Aceitar</button>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    @if (pedidoDetalhes != null)
+    {
+        <div class="modal" tabindex="-1" style="display: block; background-color: rgba(0,0,0,0.5);">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Detalhes do Pedido</h5>
+                        <button type="button" class="btn-close" @onclick="FecharDetalhes"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p><strong>Cliente:</strong> @pedidoDetalhes.Nome</p>
+                        <p><strong>Data:</strong> @pedidoDetalhes.DataPedido.ToString("dd/MM/yyyy HH:mm")</p>
+                        <p><strong>Status:</strong> @pedidoDetalhes.Status</p>
+
+                        <h6 class="mt-4">Itens do Pedido:</h6>
+                        <table class="table table-sm">
+                            <thead>
+                                <tr>
+                                    <th>Produto</th>
+                                    <th>Quantidade</th>
+                                    <th>Preço Unit.</th>
+                                    <th>Subtotal</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in pedidoDetalhes.Itens)
+                                {
+                                    <tr>
+                                        <td>@item.Produto.Nome</td>
+                                        <td>@item.Quantidade</td>
+                                        <td>@item.PrecoUnitario.ToString("C")</td>
+                                        <td>@((item.Quantidade * item.PrecoUnitario).ToString("C"))</td>
+                                    </tr>
+                                }
+                            </tbody>
+                            <tfoot>
+                                <tr>
+                                    <td colspan="3" class="text-end"><strong>Total:</strong></td>
+                                    <td><strong>@pedidoDetalhes.ValorTotal.ToString("C")</strong></td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" @onclick="FecharDetalhes">Fechar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+}
+
+@code {
+    private List<Pedido> Pedidos = new();
+    private Pedido? pedidoDetalhes;
+    private bool isLoading = true;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            isLoading = true;
+            Pedidos = await DbContext.Pedidos
+                .Include(p => p.Itens)
+                .ThenInclude(i => i.Produto)
+                .OrderByDescending(p => p.DataPedido)
+                .ToListAsync();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Erro ao carregar pedidos: {ex.Message}");
+        }
+        finally
+        {
+            isLoading = false;
+        }
+    }
+
+    private async Task MostrarDetalhes(int pedidoId)
+    {
+        pedidoDetalhes = await DbContext.Pedidos
+            .Include(p => p.Itens)
+            .ThenInclude(i => i.Produto)
+            .FirstOrDefaultAsync(p => p.Id == pedidoId);
+    }
+
+    private void FecharDetalhes()
+    {
+        pedidoDetalhes = null;
+    }
+
+    private async Task AceitarPedido(int pedidoId)
+    {
+        var pedido = await DbContext.Pedidos
+            .Include(p => p.Itens)
+            .ThenInclude(i => i.Produto)
+            .FirstOrDefaultAsync(p => p.Id == pedidoId);
+
+        if (pedido != null)
+        {
+            bool estoqueDisponivel = true;
+            foreach (var item in pedido.Itens)
+            {
+                var produto = item.Produto;
+                if (produto == null || produto.EmStock < item.Quantidade)
+                {
+                    estoqueDisponivel = false;
+                    Console.WriteLine($"Estoque insuficiente para o produto {produto?.Nome}");
+                    break;
+                }
+            }
+
+            if (estoqueDisponivel)
+            {
+                foreach (var item in pedido.Itens)
+                {
+                    item.Produto.EmStock -= item.Quantidade;
+                }
+                pedido.Status = "Aceito";
+                await DbContext.SaveChangesAsync();
+
+               
+                await OnInitializedAsync();
+            }
+        }
+    }
+}

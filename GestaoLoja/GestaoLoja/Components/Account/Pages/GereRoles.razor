@@ -1,0 +1,262 @@
+﻿@page "/Account/GereRoles"
+
+@attribute [Authorize(Roles = "Admin,Funcionario")]
+
+@using Microsoft.AspNetCore.Authorization
+@using Microsoft.AspNetCore.Identity
+@using GestaoLoja.Data
+@using Microsoft.EntityFrameworkCore
+@inject UserManager<ApplicationUser> UserManager
+@inject RoleManager<IdentityRole> RoleManager
+@inject NavigationManager NavigationManager
+@inject AuthenticationStateProvider AuthenticationStateProvider
+@rendermode InteractiveServer
+
+<h3>GereRoles</h3>
+
+@if (isLoading)
+{
+    <p>A carregar dados...</p>
+}
+else if (!hasPermission)
+{
+    <p class="text-danger">Não tem permissão para acessar esta página.</p>
+}
+else
+{
+    <div>
+        <h4>Utilizadores</h4>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Email</th>
+                    <th>Roles</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var user in Users)
+                {
+                    <tr>
+                        <td>@user.UserName</td>
+                        <td>@user.Email</td>
+                        <td>@string.Join(", ", user.Roles)</td>
+                        <td>
+                            <button class="btn btn-primary btn-sm" @onclick="() => OpenRoleEditor(user.Id)">Gerir Roles</button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    @if (selectedUser != null)
+    {
+        <div class="mt-3">
+            <h4>Gerir Roles para: @selectedUser.UserName</h4>
+            <EditForm Model="selectedUser" OnValidSubmit="SaveUserChanges">
+                <DataAnnotationsValidator />
+                <ValidationSummary />
+
+                <div>
+                    @foreach (var role in Roles)
+                    {
+                        <div>
+                            <input type="checkbox" id="@role"
+                                   checked="@selectedUser.Roles.Contains(role)"
+                                   @onchange="(e) => UpdateRole(role, (bool)e.Value)" />
+                            <label for="@role">@role</label>
+                        </div>
+                    }
+                </div>
+
+                <button class="btn btn-secondary mt-3" @onclick="CloseRoleEditor">Fechar</button>
+                <button class="btn btn-primary mt-3" type="submit">Salvar Alterações</button>
+            </EditForm>
+        </div>
+    }
+}
+
+@code {
+    private bool isLoading = true;
+    private bool hasPermission = false;
+    private List<ApplicationUser> Users = new();
+    private List<string> Roles = new();
+    private ApplicationUser? selectedUser;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthenticationStateProvider.GetAuthenticationStateAsync();
+        var user = authState.User;
+
+        // Verificar se o usuário tem permissão
+        hasPermission = user.IsInRole("Admin") || user.IsInRole("Funcionario");
+
+        Console.WriteLine($"Verificando permissão: Tem permissão? {hasPermission}");
+
+        if (hasPermission)
+        {
+            await LoadDataAsync();
+        }
+
+        isLoading = false;
+        Console.WriteLine("Inicialização completa.");
+    }
+
+    private async Task LoadDataAsync()
+    {
+        Console.WriteLine("Carregando dados de usuários e roles...");
+        try
+        {
+            var allUsers = await UserManager.Users.ToListAsync();
+            Users = new List<ApplicationUser>();
+
+            foreach (var user in allUsers)
+            {
+                var roles = await UserManager.GetRolesAsync(user);
+                Console.WriteLine($"Usuário carregado: {user.UserName}, Roles: {string.Join(", ", roles)}");
+
+                Users.Add(new ApplicationUser
+                    {
+                        Id = user.Id,
+                        UserName = user.UserName,
+                        Email = user.Email,
+                        Roles = roles.ToList()
+                    });
+            }
+
+            Roles = (await RoleManager.Roles.Select(r => r.Name).ToListAsync()).ToList();
+            Console.WriteLine($"Roles carregados: {string.Join(", ", Roles)}");
+
+            Console.WriteLine("Usuários e roles carregados com sucesso.");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Erro ao carregar usuários e roles: {ex.Message}");
+        }
+    }
+
+    private void OpenRoleEditor(string userId)
+    {
+        Console.WriteLine($"Botão 'Gerir Roles' clicado para o usuário com ID: {userId}");
+
+        // Verificar se o evento está sendo chamado
+        if (userId != null)
+        {
+            Console.WriteLine($"Abrindo editor para o usuário com ID: {userId}");
+        }
+
+        // Definir o usuário selecionado
+        selectedUser = Users.FirstOrDefault(u => u.Id == userId);
+
+        if (selectedUser != null)
+        {
+            Console.WriteLine($"Editor de roles aberto para: {selectedUser.UserName} ({selectedUser.Id})");
+        }
+        else
+        {
+            Console.WriteLine($"Erro: Usuário com ID {userId} não encontrado!");
+        }
+
+        // Forçar re-renderização para mostrar o editor
+        StateHasChanged();
+    }
+
+
+    private void CloseRoleEditor()
+    {
+        Console.WriteLine($"Fechando editor de roles para o usuário: {selectedUser?.UserName ?? "Nenhum usuário selecionado"}");
+
+        selectedUser = null;
+        StateHasChanged();  // Forçar re-renderização para fechar o editor
+    }
+
+    private async Task UpdateRole(string role, bool isChecked)
+    {
+        Console.WriteLine($"Atualizando role: {role} para o usuário: {selectedUser?.UserName ?? "Nenhum usuário selecionado"}");
+
+        if (selectedUser == null) return;
+
+        try
+        {
+            var user = await UserManager.FindByIdAsync(selectedUser.Id);
+            if (user == null)
+            {
+                Console.WriteLine($"Erro: Usuário com ID {selectedUser.Id} não encontrado!");
+                return;
+            }
+
+            if (isChecked)
+            {
+                if (!await UserManager.IsInRoleAsync(user, role))
+                {
+                    await UserManager.AddToRoleAsync(user, role);
+                    Console.WriteLine($"Role {role} adicionada ao usuário {user.UserName}.");
+                }
+            }
+            else
+            {
+                if (await UserManager.IsInRoleAsync(user, role))
+                {
+                    await UserManager.RemoveFromRoleAsync(user, role);
+                    Console.WriteLine($"Role {role} removida do usuário {user.UserName}.");
+                }
+            }
+
+            selectedUser.Roles = (await UserManager.GetRolesAsync(user)).ToList();
+            Console.WriteLine($"Roles atualizadas para o usuário {user.UserName}: {string.Join(", ", selectedUser.Roles)}");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Erro ao atualizar roles para o usuário {selectedUser?.UserName}: {ex.Message}");
+        }
+    }
+
+    private async Task SaveUserChanges()
+    {
+        if (selectedUser == null) return;
+
+        Console.WriteLine($"Salvando alterações de roles para o usuário: {selectedUser.UserName} ({selectedUser.Id})");
+
+        try
+        {
+            var user = await UserManager.FindByIdAsync(selectedUser.Id);
+            if (user == null)
+            {
+                Console.WriteLine($"Erro: Usuário com ID {selectedUser.Id} não encontrado!");
+                return;
+            }
+
+            // Atualiza as roles do usuário no banco de dados
+            var userRoles = await UserManager.GetRolesAsync(user);
+            var rolesToAdd = selectedUser.Roles.Except(userRoles).ToList();
+            var rolesToRemove = userRoles.Except(selectedUser.Roles).ToList();
+
+            Console.WriteLine($"Roles a adicionar: {string.Join(", ", rolesToAdd)}");
+            Console.WriteLine($"Roles a remover: {string.Join(", ", rolesToRemove)}");
+
+            foreach (var role in rolesToAdd)
+            {
+                await UserManager.AddToRoleAsync(user, role);
+                Console.WriteLine($"Role {role} adicionada ao usuário {user.UserName}");
+            }
+
+            foreach (var role in rolesToRemove)
+            {
+                await UserManager.RemoveFromRoleAsync(user, role);
+                Console.WriteLine($"Role {role} removida do usuário {user.UserName}");
+            }
+
+            Console.WriteLine($"Roles salvas para o usuário: {selectedUser.UserName}");
+
+            // Atualizar a interface
+            await LoadDataAsync();
+            selectedUser = null;
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Erro ao salvar alterações para o usuário {selectedUser?.UserName}: {ex.Message}");
+        }
+    }
+}

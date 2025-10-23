@@ -1,0 +1,270 @@
+﻿@page "/carrinho"
+@using RCLComum.Services.Carrinho
+@using RCLAPI.DTO
+@using Microsoft.AspNetCore.Components.Authorization
+@inject ICarrinhoService CarrinhoService
+@inject NavigationManager NavigationManager
+@inject AuthenticationStateProvider AuthStateProvider
+
+<div class="container mt-4">
+    <h3 class="mb-4">Seu Carrinho de Compras</h3>
+
+    @if (itensCarrinho == null)
+    {
+        <div class="text-center">
+            <p>Carregando...</p>
+        </div>
+    }
+    else if (!itensCarrinho.Any())
+    {
+        <div class="text-center">
+            <p>Seu carrinho está vazio</p>
+            <a href="/" class="btn btn-primary">Continuar Comprando</a>
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            <div class="col-md-8">
+                @foreach (var item in itensCarrinho)
+                {
+                    <div class="card mb-3">
+                        <div class="row g-0">
+                            <div class="col-md-3">
+                                @if (item.ImagemProduto != null && item.ImagemProduto.Length > 0)
+                                {
+                                    <img src="data:image/*;base64,@(Convert.ToBase64String(item.ImagemProduto))"
+                                         class="img-fluid rounded-start" alt="@item.NomeProduto">
+                                }
+                            </div>
+                            <div class="col-md-9">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between">
+                                        <h5 class="card-title">@item.NomeProduto</h5>
+                                        <button class="btn-remove" @onclick="() => RemoverItem(item.ProdutoId)">
+                                            <img src="/images/bin.png" alt="Remover item" class="bin-icon" />
+                                        </button>
+                                    </div>
+                                    <p class="card-text">Preço: @item.PrecoUnitario €</p>
+                                    <div class="d-flex align-items-center">
+                                        <button class="btn btn-sm btn-outline-primary quantidade-btn"
+                                                @onclick="() => AtualizarQuantidade(item, -1)"
+                                                disabled="@(item.Quantidade <= 1)">
+                                            -
+                                        </button>
+                                        <span class="mx-2">@item.Quantidade</span>
+                                        <button class="btn btn-sm btn-outline-primary quantidade-btn"
+                                                @onclick="() => AtualizarQuantidade(item, 1)"
+                                                disabled="@(item.Quantidade >= item.EstoqueDisponivel)">
+                                            +
+                                        </button>
+                                    </div>
+                                    <p class="card-text">
+                                        <small class="text-muted">
+                                            Total: @(item.Quantidade * item.PrecoUnitario) €
+                                        </small>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="card-title mb-0">Resumo do Pedido</h5>
+                            @if (itensCarrinho?.Any() == true)
+                            {
+                                <button class="btn-remove" @onclick="LimparCarrinho" title="Limpar Carrinho">
+                                    <img src="/images/bin.png" alt="Limpar carrinho" class="bin-icon" />
+                                </button>
+                            }
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>Subtotal</span>
+                            <span>@subtotal.ToString("F2") €</span>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between mb-3">
+                            <strong>Total</strong>
+                            <strong>@total.ToString("F2") €</strong>
+                        </div>
+
+                        <AuthorizeView>
+                            <Authorized>
+                                <button class="btn btn-success w-100" @onclick="ProsseguirParaCheckout">
+                                    Prosseguir para Checkout
+                                </button>
+                            </Authorized>
+                            <NotAuthorized>
+                                <div class="alert alert-info">
+                                    <p>Faça login para finalizar sua compra</p>
+                                    <button class="btn btn-primary w-100" @onclick="RedirecionarParaLogin">
+                                        Fazer Login
+                                    </button>
+                                </div>
+                            </NotAuthorized>
+                        </AuthorizeView>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@code {
+    private List<ItemCarrinhoCompra> itensCarrinho;
+    private decimal subtotal = 0;
+    private decimal total = 0;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await CarregarCarrinho();
+    }
+
+    private async Task CarregarCarrinho()
+    {
+        var response = await CarrinhoService.ObterCarrinho();
+        if (response.Data != null)
+        {
+            itensCarrinho = response.Data;
+            CalcularTotais();
+        }
+    }
+
+    private void CalcularTotais()
+    {
+        subtotal = itensCarrinho.Sum(item => item.Quantidade * item.PrecoUnitario);
+        total = subtotal;
+    }
+
+    private async Task RemoverItem(int produtoId)
+    {
+        var resultado = await CarrinhoService.RemoverItem(produtoId);
+        if (resultado.Data)
+        {
+            await CarregarCarrinho();
+        }
+    }
+
+    private async Task LimparCarrinho()
+    {
+        var resultado = await CarrinhoService.LimparCarrinho();
+        if (resultado.Data)
+        {
+            await CarregarCarrinho();
+        }
+    }
+
+    private async Task AtualizarQuantidade(ItemCarrinhoCompra item, int alteracao)
+    {
+        var novaQuantidade = item.Quantidade + alteracao;
+        if (novaQuantidade > 0 && novaQuantidade <= item.EstoqueDisponivel)
+        {
+            var resultado = await CarrinhoService.AtualizarQuantidade(item.ProdutoId, novaQuantidade);
+            if (resultado.Data)
+            {
+                await CarregarCarrinho();
+            }
+        }
+    }
+
+    private void RedirecionarParaLogin()
+    {
+        NavigationManager.NavigateTo("/modalogin");
+    }
+
+    private void ProsseguirParaCheckout()
+    {
+        NavigationManager.NavigateTo("/checkout");
+    }
+}
+
+<style>
+    .card {
+        border: none;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .quantidade-btn {
+        border-radius: 50%;
+        width: 24px;
+        height: 24px;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px;
+    }
+
+    .img-fluid {
+        max-height: 150px;
+        object-fit: cover;
+    }
+
+    .btn-remove {
+        background: none;
+        border: none;
+        padding: 4px;
+        cursor: pointer;
+        transition: opacity 0.2s;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .btn-remove:hover {
+            opacity: 0.7;
+            background-color: rgba(0,0,0,0.05);
+            border-radius: 4px;
+        }
+
+    .bin-icon {
+        width: 20px;
+        height: 20px;
+        object-fit: contain;
+    }
+
+    .card-title {
+        margin-bottom: 0;
+        font-weight: 500;
+        flex: 1;
+    }
+
+    .card-text {
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .text-muted {
+        color: #6c757d;
+    }
+
+    .btn-success {
+        background-color: #28a745;
+        border-color: #28a745;
+    }
+
+        .btn-success:hover {
+            background-color: #218838;
+            border-color: #1e7e34;
+        }
+
+    hr {
+        margin: 1rem 0;
+        color: inherit;
+        background-color: currentColor;
+        border: 0;
+        opacity: 0.25;
+    }
+
+    .alert-info {
+        color: #0c5460;
+        background-color: #d1ecf1;
+        border-color: #bee5eb;
+    }
+</style>

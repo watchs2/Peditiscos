@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jorba\\source\\repos\\PWeb2024\\Ficha_04\\RESTfulAPIPWeb_V2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D95AA174-7462-4BAC-A23B-02177897999C}|RESTfulAPI\\RESTfulAPI.csproj|c:\\users\\jorba\\source\\repos\\pweb2024\\ficha_04\\restfulapipweb_v2\\restfulapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95AA174-7462-4BAC-A23B-02177897999C}|RESTfulAPI\\RESTfulAPI.csproj|solutionrelative:restfulapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95AA174-7462-4BAC-A23B-02177897999C}|RESTfulAPI\\RESTfulAPI.csproj|c:\\users\\jorba\\source\\repos\\pweb2024\\ficha_04\\restfulapipweb_v2\\restfulapi\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95AA174-7462-4BAC-A23B-02177897999C}|RESTfulAPI\\RESTfulAPI.csproj|solutionrelative:restfulapi\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95AA174-7462-4BAC-A23B-02177897999C}|RESTfulAPI\\RESTfulAPI.csproj|c:\\users\\jorba\\source\\repos\\pweb2024\\ficha_04\\restfulapipweb_v2\\restfulapi\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95AA174-7462-4BAC-A23B-02177897999C}|RESTfulAPI\\RESTfulAPI.csproj|solutionrelative:restfulapi\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D95AA174-7462-4BAC-A23B-02177897999C}|RESTfulAPI\\RESTfulAPI.csproj|c:\\users\\jorba\\source\\repos\\pweb2024\\ficha_04\\restfulapipweb_v2\\restfulapi\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D95AA174-7462-4BAC-A23B-02177897999C}|RESTfulAPI\\RESTfulAPI.csproj|solutionrelative:restfulapi\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoriasController.cs",
+              "DocumentMoniker": "C:\\Users\\jorba\\source\\repos\\PWeb2024\\Ficha_04\\RESTfulAPIPWeb_V2\\RESTfulAPI\\Controllers\\CategoriasController.cs",
+              "RelativeDocumentMoniker": "RESTfulAPI\\Controllers\\CategoriasController.cs",
+              "ToolTip": "C:\\Users\\jorba\\source\\repos\\PWeb2024\\Ficha_04\\RESTfulAPIPWeb_V2\\RESTfulAPI\\Controllers\\CategoriasController.cs",
+              "RelativeToolTip": "RESTfulAPI\\Controllers\\CategoriasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-08T21:29:55.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jorba\\source\\repos\\PWeb2024\\Ficha_04\\RESTfulAPIPWeb_V2\\RESTfulAPI\\Repositories\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "RESTfulAPI\\Repositories\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\jorba\\source\\repos\\PWeb2024\\Ficha_04\\RESTfulAPIPWeb_V2\\RESTfulAPI\\Repositories\\ProdutoRepository.cs",
+              "RelativeToolTip": "RESTfulAPI\\Repositories\\ProdutoRepository.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwDUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T21:38:51.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\jorba\\source\\repos\\PWeb2024\\Ficha_04\\RESTfulAPIPWeb_V2\\RESTfulAPI\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "RESTfulAPI\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\jorba\\source\\repos\\PWeb2024\\Ficha_04\\RESTfulAPIPWeb_V2\\RESTfulAPI\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "RESTfulAPI\\Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T21:37:45.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jorba\\source\\repos\\PWeb2024\\Ficha_04\\RESTfulAPIPWeb_V2\\RESTfulAPI\\Program.cs",
+              "RelativeDocumentMoniker": "RESTfulAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\jorba\\source\\repos\\PWeb2024\\Ficha_04\\RESTfulAPIPWeb_V2\\RESTfulAPI\\Program.cs",
+              "RelativeToolTip": "RESTfulAPI\\Program.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAmwEgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-09T14:04:13.659Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

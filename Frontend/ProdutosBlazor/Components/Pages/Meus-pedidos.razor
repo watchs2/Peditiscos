@@ -1,0 +1,168 @@
+﻿@page "/meus-pedidos"
+@using RCLAPI.Services
+@using RCLAPI.DTO
+@inject IApiServices ApiService
+@inject NavigationManager NavigationManager
+
+<div class="container mt-4">
+    <h3>Meus Pedidos</h3>
+
+    <AuthorizeView>
+        <Authorized>
+            @if (carregando)
+            {
+                <div class="text-center">
+                    <div class="spinner-border" role="status">
+                        <span class="visually-hidden">Carregando...</span>
+                    </div>
+                </div>
+            }
+            else if (pedidos == null || !pedidos.Any())
+            {
+                <div class="alert alert-info">
+                    Você ainda não tem nenhum pedido.
+                    <button class="btn btn-primary ms-3" @onclick="VoltarParaLoja">
+                        Fazer Compras
+                    </button>
+                </div>
+            }
+            else
+            {
+                <div class="row">
+                    @foreach (var pedido in pedidos)
+                    {
+                        <div class="col-12 mb-4">
+                            <div class="card">
+                                <div class="card-header d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <strong>Pedido #@pedido.Id</strong>
+                                        <span class="ms-3 text-muted">
+                                            @pedido.DataPedido.ToLocalTime().ToString("dd/MM/yyyy HH:mm")
+                                        </span>
+                                    </div>
+                                    <span class="badge bg-@GetStatusColor(pedido.Status)">
+                                        @pedido.Status
+                                    </span>
+                                </div>
+
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-md-8">
+                                            <h6 class="mb-3">Itens do Pedido</h6>
+                                            <div class="table-responsive">
+                                                <table class="table table-sm">
+                                                    <thead>
+                                                        <tr>
+                                                            <th>Produto</th>
+                                                            <th class="text-center">Qtd</th>
+                                                            <th class="text-end">Preço</th>
+                                                            <th class="text-end">Subtotal</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        @foreach (var item in pedido.Itens)
+                                                        {
+                                                            <tr>
+                                                                <td>@item.NomeProduto</td>
+                                                                <td class="text-center">@item.Quantidade</td>
+                                                                <td class="text-end">€@item.PrecoUnitario.ToString("F2")</td>
+                                                                <td class="text-end">€@item.SubTotal.ToString("F2")</td>
+                                                            </tr>
+                                                        }
+                                                    </tbody>
+                                                    <tfoot>
+                                                        <tr>
+                                                            <td colspan="3" class="text-end"><strong>Total</strong></td>
+                                                            <td class="text-end"><strong>€@pedido.ValorTotal.ToString("F2")</strong></td>
+                                                        </tr>
+                                                    </tfoot>
+                                                </table>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-md-4">
+                                            <h6 class="mb-3">Endereço de Entrega</h6>
+                                            <p class="mb-1"><strong>@pedido.Nome @pedido.Apelido</strong></p>
+                                            <p class="mb-1">@pedido.Rua, @pedido.Numero</p>
+                                            @if (!string.IsNullOrEmpty(pedido.Complemento))
+                                            {
+                                                <p class="mb-1">@pedido.Complemento</p>
+                                            }
+                                            <p>@pedido.Cidade - @pedido.CodigoPostal</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="text-end mt-3">
+                                        <button class="btn btn-outline-primary btn-sm" @onclick="() => VerDetalhesPedido(pedido.Id)">
+                                            Ver Detalhes
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        </Authorized>
+
+    </AuthorizeView>
+</div>
+
+@code {
+    private List<PedidoDTO> pedidos;
+    private bool carregando = true;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await CarregarPedidos();
+    }
+
+    private async Task CarregarPedidos()
+    {
+        try
+        {
+            var response = await ApiService.GetMeusPedidos();
+            if (response.Data != null)
+            {
+                pedidos = response.Data;
+            }
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Erro ao carregar pedidos: {ex.Message}");
+        }
+        finally
+        {
+            carregando = false;
+        }
+    }
+
+    private string GetStatusColor(string status)
+    {
+        return status?.ToLower() switch
+        {
+            "pendente" => "warning",
+            "confirmado" => "info",
+            "em preparação" => "primary",
+            "em entrega" => "info",
+            "entregue" => "success",
+            "cancelado" => "danger",
+            _ => "secondary"
+        };
+    }
+
+    private void VoltarParaLoja()
+    {
+        NavigationManager.NavigateTo("/");
+    }
+
+    private void RedirecionarParaLogin()
+    {
+        NavigationManager.NavigateTo("/modalogin");
+    }
+
+    private void VerDetalhesPedido(int pedidoId)
+    {
+        NavigationManager.NavigateTo($"/pedido-sucesso/{pedidoId}");
+    }
+}

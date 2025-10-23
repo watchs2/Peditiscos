@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "ManifestType": "Publish",
+  "Endpoints": [
+    {
+      "Route": "RCLProdutos.styles.css",
+      "AssetFile": "RCLProdutos.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11228"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BZx4AqL4eBBWv6kWFAfrtJmlL/4A2avB1Kvxfd+JXSg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 04 Jan 2025 01:27:10 GMT"
+        },
+        {
+          "Name": "Link",
+          "Value": "<_content/RCLComum/RCLComum.hf7k6hm7l4.bundle.scp.css>; rel=\"preload\"; as=\"style\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-BZx4AqL4eBBWv6kWFAfrtJmlL/4A2avB1Kvxfd+JXSg="
+        }
+      ]
+    },
+    {
+      "Route": "RCLProdutos.xdpi3y2yu5.styles.css",
+      "AssetFile": "RCLProdutos.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "11228"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"BZx4AqL4eBBWv6kWFAfrtJmlL/4A2avB1Kvxfd+JXSg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 04 Jan 2025 01:27:10 GMT"
+        },
+        {
+          "Name": "Link",
+          "Value": "<_content/RCLComum/RCLComum.hf7k6hm7l4.bundle.scp.css>; rel=\"preload\"; as=\"style\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xdpi3y2yu5"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-BZx4AqL4eBBWv6kWFAfrtJmlL/4A2avB1Kvxfd+JXSg="
+        },
+        {
+          "Name": "label",
+          "Value": "RCLProdutos.styles.css"
+        }
+      ]
+    },
+    {
+      "Route": "_content/RCLComum/RCLComum.bundle.scp.css",
+      "AssetFile": "_content/RCLComum/RCLComum.hf7k6hm7l4.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3816"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y9OegZMJmF35zEVIFkUapwkI3a31LYcaCALM/kwK9uc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 26 Dec 2024 11:51:30 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y9OegZMJmF35zEVIFkUapwkI3a31LYcaCALM/kwK9uc="
+        }
+      ]
+    },
+    {
+      "Route": "_content/RCLComum/RCLComum.hf7k6hm7l4.bundle.scp.css",
+      "AssetFile": "_content/RCLComum/RCLComum.hf7k6hm7l4.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3816"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y9OegZMJmF35zEVIFkUapwkI3a31LYcaCALM/kwK9uc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 26 Dec 2024 11:51:30 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hf7k6hm7l4"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y9OegZMJmF35zEVIFkUapwkI3a31LYcaCALM/kwK9uc="
+        },
+        {
+          "Name": "label",
+          "Value": "_content/RCLComum/RCLComum.bundle.scp.css"
+        }
+      ]
+    }
+  ]
+}

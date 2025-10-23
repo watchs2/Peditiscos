@@ -1,0 +1,190 @@
+﻿@page "/Account/GereUser"
+
+@using Microsoft.AspNetCore.Identity
+@using GestaoLoja.Data
+@using Microsoft.EntityFrameworkCore;
+@using Microsoft.AspNetCore.Authorization
+@inject UserManager<ApplicationUser> UserManager
+@inject RoleManager<IdentityRole> RoleManager
+@inject NavigationManager NavigationManager
+@inject AuthenticationStateProvider AuthenticationStateProvider
+@rendermode InteractiveServer
+
+@attribute [Authorize(Roles = "Admin,Funcionario")]
+
+<h3>Gerir Utilizadores</h3>
+
+@if (isLoading)
+{
+    <p>A carregar dados...</p>
+}
+else if (!hasPermission)
+{
+    <p class="text-danger">Não tem permissão para acessar esta página.</p>
+}
+else
+{
+    <div>
+        <h4>Usuários</h4>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Email</th>
+                    <th>Roles</th>
+                    <th>Status</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var user in Users)
+                {
+                    <tr>
+                        <td>@user.UserName</td>
+                        <td>@user.Email</td>
+                        <td>@string.Join(", ", user.Roles)</td>
+                        <td>@user.Status</td>
+                        <td>
+                            <button class="btn btn-primary btn-sm" @onclick="() => OpenUserEditor(user.Id)">Editar</button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    @if (selectedUser != null)
+    {
+        <div class="mt-3">
+            <h4>Editar Utilizador: @selectedUser.UserName</h4>
+            <div>
+                <h5>Alterar Status</h5>
+                <select @bind="selectedUser.Status" class="form-control">
+                    <option value="Pendente">Pendente</option>
+                    <option value="Ativo">Ativo</option>
+                </select>
+                <h5>Gerir Roles</h5>
+                @foreach (var role in Roles)
+                {
+                    <div>
+                        <input type="checkbox" id="@role" checked="@selectedUser.Roles.Contains(role)" @onchange="e => UpdateRole(role, (bool)e.Value)" />
+                        <label for="@role">@role</label>
+                    </div>
+                }
+            </div>
+            <button class="btn btn-secondary mt-3" @onclick="CloseUserEditor">Fechar</button>
+            <button class="btn btn-primary mt-3" @onclick="SaveUserChanges">Salvar Alterações</button>
+        </div>
+    }
+}
+
+@code {
+    private bool isLoading = true;
+    private bool hasPermission = false;
+    private List<ApplicationUser> Users = new();
+    private List<string> Roles = new();
+    private ApplicationUser? selectedUser;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var authState = await AuthenticationStateProvider.GetAuthenticationStateAsync();
+        var user = authState.User;
+
+        // Verificar se o usuário tem permissão
+        hasPermission = user.IsInRole("Admin") || user.IsInRole("Funcionario");
+
+        if (hasPermission)
+        {
+            await LoadDataAsync();
+        }
+
+        isLoading = false;
+    }
+
+    private async Task LoadDataAsync()
+    {
+        // Carregar todos os usuários e suas roles
+        var allUsers = await UserManager.Users.ToListAsync();
+        Users = new List<ApplicationUser>();
+
+        foreach (var user in allUsers)
+        {
+            var roles = await UserManager.GetRolesAsync(user);
+            var status = user.Roles.Contains("Cliente") && user.Roles.Contains("Pendente") ? "Pendente" : "Ativo"; // Atribuindo status conforme role
+            Users.Add(new ApplicationUser
+                {
+                    Id = user.Id,
+                    UserName = user.UserName,
+                    Email = user.Email,
+                    Roles = roles.ToList(),
+                    Status = status
+                });
+        }
+
+        // Carregar todas as roles existentes
+        Roles = (await RoleManager.Roles.Select(r => r.Name).ToListAsync()).ToList();
+    }
+
+    private void OpenUserEditor(string userId)
+    {
+        selectedUser = Users.FirstOrDefault(u => u.Id == userId);
+    }
+
+    private void CloseUserEditor()
+    {
+        selectedUser = null;
+    }
+
+    private async Task UpdateRole(string role, bool isChecked)
+    {
+        if (selectedUser == null) return;
+
+        var user = await UserManager.FindByIdAsync(selectedUser.Id);
+
+        if (isChecked)
+        {
+            // Adicionar role ao usuário
+            if (!await UserManager.IsInRoleAsync(user, role))
+            {
+                await UserManager.AddToRoleAsync(user, role);
+            }
+        }
+        else
+        {
+            // Remover role do usuário
+            if (await UserManager.IsInRoleAsync(user, role))
+            {
+                await UserManager.RemoveFromRoleAsync(user, role);
+            }
+        }
+
+        // Atualizar a lista de roles do usuário localmente
+        selectedUser.Roles = (await UserManager.GetRolesAsync(user)).ToList();
+    }
+
+    private async Task SaveUserChanges()
+    {
+        if (selectedUser == null) return;
+
+        var user = await UserManager.FindByIdAsync(selectedUser.Id);
+
+        // Alterar o status para o valor selecionado
+        if (selectedUser.Status == "Pendente" && user.Roles.Contains("Cliente"))
+        {
+            await UserManager.RemoveFromRoleAsync(user, "Pendente");
+            await UserManager.AddToRoleAsync(user, "Ativo");
+        }
+        else if (selectedUser.Status == "Ativo" && user.Roles.Contains("Cliente"))
+        {
+            await UserManager.RemoveFromRoleAsync(user, "Ativo");
+            await UserManager.AddToRoleAsync(user, "Pendente");
+        }
+
+        // Salvar alterações de roles
+        await UserManager.UpdateAsync(user);
+
+        // Atualizar os dados na interface
+        await LoadDataAsync();
+        selectedUser = null; // Fechar o editor
+    }
+}

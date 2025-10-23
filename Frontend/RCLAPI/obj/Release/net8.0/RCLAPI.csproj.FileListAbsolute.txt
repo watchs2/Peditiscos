@@ -1,0 +1,104 @@
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\bin\Release\net8.0\RCLAPI.staticwebassets.endpoints.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\bin\Release\net8.0\RCLAPI.deps.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\bin\Release\net8.0\RCLAPI.runtimeconfig.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\bin\Release\net8.0\RCLAPI.dll
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\bin\Release\net8.0\RCLAPI.pdb
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.csproj.AssemblyReference.cache
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.AssemblyInfoInputs.cache
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.AssemblyInfo.cs
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.csproj.CoreCompileInputs.cache
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\scopedcss\bundle\RCLAPI.styles.css
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.development.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.RCLAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.RCLAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.build.RCLAPI.props
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.buildMultiTargeting.RCLAPI.props
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.buildTransitive.RCLAPI.props
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.pack.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.dll
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\refint\RCLAPI.dll
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.pdb
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.genruntimeconfig.cache
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\ref\RCLAPI.dll
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\bin\Release\net8.0\RCLAPI.staticwebassets.endpoints.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\bin\Release\net8.0\RCLAPI.deps.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\bin\Release\net8.0\RCLAPI.runtimeconfig.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\bin\Release\net8.0\RCLAPI.dll
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\bin\Release\net8.0\RCLAPI.pdb
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.csproj.AssemblyReference.cache
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.AssemblyInfoInputs.cache
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.AssemblyInfo.cs
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.csproj.CoreCompileInputs.cache
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\scopedcss\bundle\RCLAPI.styles.css
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.development.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.RCLAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.RCLAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.build.RCLAPI.props
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.buildMultiTargeting.RCLAPI.props
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.buildTransitive.RCLAPI.props
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.pack.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.dll
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\refint\RCLAPI.dll
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.pdb
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\RCLAPI.genruntimeconfig.cache
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\ref\RCLAPI.dll
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\bin\Release\net8.0\RCLAPI.staticwebassets.endpoints.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\bin\Release\net8.0\RCLAPI.deps.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\bin\Release\net8.0\RCLAPI.runtimeconfig.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\bin\Release\net8.0\RCLAPI.dll
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\bin\Release\net8.0\RCLAPI.pdb
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.csproj.AssemblyReference.cache
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.AssemblyInfoInputs.cache
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.AssemblyInfo.cs
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.csproj.CoreCompileInputs.cache
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\scopedcss\bundle\RCLAPI.styles.css
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.development.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.RCLAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.RCLAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.build.RCLAPI.props
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.buildMultiTargeting.RCLAPI.props
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.buildTransitive.RCLAPI.props
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.pack.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.dll
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\refint\RCLAPI.dll
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.pdb
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.genruntimeconfig.cache
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\ref\RCLAPI.dll
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\bin\Release\net8.0\RCLAPI.staticwebassets.endpoints.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\bin\Release\net8.0\RCLAPI.deps.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\bin\Release\net8.0\RCLAPI.runtimeconfig.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\bin\Release\net8.0\RCLAPI.dll
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\bin\Release\net8.0\RCLAPI.pdb
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.csproj.AssemblyReference.cache
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.AssemblyInfoInputs.cache
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.AssemblyInfo.cs
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.csproj.CoreCompileInputs.cache
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\scopedcss\bundle\RCLAPI.styles.css
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.development.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.RCLAPI.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.RCLAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.build.RCLAPI.props
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.buildMultiTargeting.RCLAPI.props
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\staticwebassets\msbuild.buildTransitive.RCLAPI.props
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.pack.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.dll
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\refint\RCLAPI.dll
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.pdb
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\RCLAPI.genruntimeconfig.cache
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\ref\RCLAPI.dll

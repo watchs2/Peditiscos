@@ -1,0 +1,87 @@
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\Ruben\pweb\vicente\Frutilandia_Light_Moodle_F10 (1)\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frutilandia_Light_Moodle_F10\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RCLAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\TrabalhoPratico\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json

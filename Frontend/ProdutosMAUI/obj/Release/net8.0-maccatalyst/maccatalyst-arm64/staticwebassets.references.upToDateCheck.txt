@@ -1,0 +1,6 @@
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLProdutos\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RCLComum\obj\Release\net8.0\staticwebassets.build.json
+C:\Users\Utilizador\Desktop\PwebTP\Frontend\RclAPI\obj\Release\net8.0\staticwebassets.build.json
